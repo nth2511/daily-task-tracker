@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "runId": "EPIC-001",
+  "pipelineId": "sdlc-full",
+  "context": {
+    "epic": "EPIC-001"
+  },
+  "startedAt": "2026-05-08T04:19:22.217Z",
+  "updatedAt": "2026-05-08T04:19:22.217Z",
+  "currentStepIdx": 0,
+  "status": "running",
+  "steps": [
+    {
+      "stepIdx": 0,
+      "agent": "plan",
+      "revision": 1,
+      "status": "awaiting_work",
+      "startedAt": "2026-05-08T04:19:22.217Z",
+      "artifactsProduced": []
+    },
+    {
+      "stepIdx": 1,
+      "agent": "design",
+      "revision": 1,
+      "status": "pending",
+      "artifactsProduced": []
+    },
+    {
+      "stepIdx": 2,
+      "agent": "test-plan",
+      "revision": 1,
+      "status": "pending",
+      "artifactsProduced": []
+    },
+    {
+      "stepIdx": 3,
+      "agent": "implement",
+      "revision": 1,
+      "status": "pending",
+      "artifactsProduced": []
+    },
+    {
+      "stepIdx": 4,
+      "agent": "review",
+      "revision": 1,
+      "status": "pending",
+      "artifactsProduced": []
+    },
+    {
+      "stepIdx": 5,
+      "agent": "execute-test",
+      "revision": 1,
+      "status": "pending",
+      "artifactsProduced": []
+    },
+    {
+      "stepIdx": 6,
+      "agent": "release",
+      "revision": 1,
+      "status": "pending",
+      "artifactsProduced": []
+    },
+    {
+      "stepIdx": 7,
+      "agent": "monitor",
+      "revision": 1,
+      "status": "pending",
+      "artifactsProduced": []
+    },
+    {
+      "stepIdx": 8,
+      "agent": "doc-sync",
+      "revision": 1,
+      "status": "pending",
+      "artifactsProduced": []
+    }
+  ]
+}

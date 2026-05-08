@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"D:\\\\Working\\\\RnD\\\\daily-task-tracker\")",
+      "Bash(powershell *)"
+    ]
+  }
+}

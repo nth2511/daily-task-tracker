@@ -1,0 +1,77 @@
+{
+  "id": "EPIC-001",
+  "title": "Login using email/password",
+  "description": "Credential-based authentication with email and password, session management, account protection, and post-login navigation.",
+  "pipeline": "sdlc-full",
+  "agent": "design",
+  "agents": [
+    "plan",
+    "design",
+    "test-plan",
+    "implement",
+    "review",
+    "execute-test",
+    "release",
+    "monitor",
+    "doc-sync"
+  ],
+  "currentStep": 1,
+  "status": "in_progress",
+  "createdAt": "2026-05-08T03:58:54.853Z",
+  "stepStates": [
+    {
+      "agent": "plan",
+      "status": "completed",
+      "startedAt": "2026-05-08T03:58:54.853Z",
+      "finishedAt": "2026-05-08T09:00:00.000Z"
+    },
+    {
+      "agent": "design",
+      "status": "pending",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "agent": "test-plan",
+      "status": "pending",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "agent": "implement",
+      "status": "pending",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "agent": "review",
+      "status": "pending",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "agent": "execute-test",
+      "status": "pending",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "agent": "release",
+      "status": "pending",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "agent": "monitor",
+      "status": "pending",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "agent": "doc-sync",
+      "status": "pending",
+      "startedAt": null,
+      "finishedAt": null
+    }
+  ]
+}
